@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="blue_primary">#1565C0</color>
+    <color name="on_blue_primary">#FFFFFF</color>
+
+    <color name="blue_primary_container">#D2E4FF</color>
+    <color name="on_blue_primary_container">#001C3B</color>
+</resources>

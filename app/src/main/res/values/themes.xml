@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.KalkulatorBMI" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorOnPrimary">@color/on_blue_primary</item>
+        <item name="colorPrimaryContainer">@color/blue_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_blue_primary_container</item>
+    </style>
+
+    <style name="Theme.KalkulatorBMI" parent="Base.Theme.KalkulatorBMI" />
+</resources>
